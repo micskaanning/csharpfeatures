@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/SolutionFolder1/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="NewCSharpFeatures/NewCSharpFeatures.csproj" />
+</Solution>
